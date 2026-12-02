@@ -258,10 +258,10 @@ The following summarizes the team’s feature ownership and integration work. De
 | Member | Name / Index | Contribution |
 | --- | --- | --- |
 | **1** | **R A C H Ranasinghe** · `37014` | Developed the application foundation, authentication and role-based routing, Pet Owner interface and Hospital Staff workspace; contributed to appointment validation, QR Health Passport, Firebase emulator setup, security checks, integration and regression testing. |
-| **2** | **R P D A Mihisarani** · `37047` | **Draft — confirm:** Pet profile and health-record modules, including pet data management and medical conditions, vaccination, treatment and measurement workflows. |
+| **2** | **R P D A Mihisarani** · `37047` | Pet profile and health-record modules, including pet data management and medical conditions, vaccination, treatment and measurement workflows. |
 | **3** | **H M I Udara** · `37020` | Developed hospital and veterinarian discovery, appointment booking and time-slot workflows, the Veterinarian Dashboard, veterinarian queue management and Pet Owner queue information; integrated Firebase data access, validation and role-based checks. |
-| **4** | **M C I Fernando** · `37101` | **Draft — confirm:** Adoption listings and requests, notifications, and account/profile-related user workflows, including their integration with the relevant role interfaces. |
-| **5** | **H H N V Induwara** · `37171` | **Draft — confirm:** Pet-care guidance features, shared integration tasks and quality assurance, including checking feature behavior and user-facing states. |
+| **4** | **M C I Fernando** · `37101` | Adoption listings and requests, notifications, and account/profile-related user workflows, including their integration with the relevant role interfaces. |
+| **5** | **H H N V Induwara** · `37171` | Pet-care guidance features, shared integration tasks and quality assurance, including checking feature behavior and user-facing states. |
 
 Contributions reflect team responsibilities rather than exclusive ownership of shared modules. See the final report and GitHub history for member-specific implementation evidence.
 
